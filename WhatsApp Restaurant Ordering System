@@ -1,0 +1,40 @@
+🤖 Built an AI Agent–Powered WhatsApp Restaurant Ordering System!
+
+Excited to share a project I recently built where multiple AI Agents automate the entire restaurant ordering experience through WhatsApp.
+
+Instead of calling or using apps, customers can simply message on WhatsApp and the AI Agents handle everything — from understanding the order to checking inventory and recording the order.
+
+🍽️ Use Case – Restaurant Food Ordering via WhatsApp
+
+Customers can place food orders directly through WhatsApp, and AI Agents automatically process the request, check availability, and confirm the order instantly.
+
+⚙️ How the AI Agent Workflow Works
+
+1️⃣ Customer sends a message on WhatsApp to place an order
+2️⃣ AI Agent understands the customer request and extracts the food items
+3️⃣ Inventory AI Agent checks if the requested food item is available
+4️⃣ If the item is unavailable, the Recommendation AI Agent suggests alternative menu items from available inventory
+5️⃣ Customer confirms the order through the conversation with the AI Agent
+6️⃣ The Order Processing AI Agent records the order in Google Sheets for kitchen tracking
+7️⃣ The Conversation Memory AI Agent maintains context during the chat for a smooth ordering experience
+
+🚀 Key Features Powered by AI Agents
+
+✅ AI Agent for understanding customer orders
+✅ AI Agent for real-time inventory validation
+✅ AI Agent for menu recommendations when items are unavailable
+✅ AI Agent for automated order processing
+✅ AI Agent with conversation memory for context-aware responses
+✅ 24/7 automated WhatsApp ordering
+
+🛠 Tech Stack
+
+• n8n – Workflow Automation
+• Twilio – WhatsApp Integration
+• Multiple AI Agents – Order understanding, inventory check, recommendations & processing
+• Google Sheets – Order logging and management
+
+This project shows how AI Agents + automation can transform restaurant operations — enabling instant customer service, reducing manual work, and making ordering as simple as sending a WhatsApp message.
+
+Just chat → AI Agent processes → order confirmed.
+
